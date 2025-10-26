@@ -1,0 +1,9 @@
+aws_region            = "us-east-1"
+environment          = "dev"
+domain_name          = "leotardlab.com"
+app_domain           = "app"
+api_domain           = "api"
+create_vpc           = true
+db_instance_class    = "db.t4g.micro"
+app_runner_cpu       = "1 vCPU"
+app_runner_memory    = "2 GB"
